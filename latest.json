@@ -3,16 +3,16 @@
   "app": "Zodi AI",
   "channel": "stable",
   "version": "1.8.3",
-  "publishedAt": "2026-11-29T23:31:07.282Z",
+  "publishedAt": "2026-11-29T23:31:42.279Z",
   "minimumSupportedVersion": "0.0.0",
   "platforms": {
     "windows-x64": {
-      "version": "1.8.2",
+      "version": "1.8.3",
       "asset": "Zodi-AI-Setup-x64.exe",
-      "url": "https://github.com/ZodiBoomer/zodi-ai-releases-publique/releases/download/desktop-v1.8.2/Zodi-AI-Setup-x64.exe",
-      "sha256": "5dd86b35982882e17ff28be2b2184975614c43a3737606d81622e988c27dcfd1",
-      "releaseTag": "desktop-v1.8.2",
-      "publishedAt": "2026-11-29T23:13:59Z"
+      "url": "https://github.com/ZodiBoomer/zodi-ai-releases-publique/releases/download/desktop-v1.8.3/Zodi-AI-Setup-x64.exe",
+      "sha256": "55eadecde7d6bb2580c7e6d5fd14a35facc6ca6e37607c09d52e2f3fc7a2d9bb",
+      "releaseTag": "desktop-v1.8.3",
+      "publishedAt": "2026-11-29T23:31:35Z"
     },
     "android-universal": {
       "version": "1.8.3",
@@ -23,20 +23,20 @@
       "publishedAt": "2026-11-29T23:30:58Z"
     },
     "linux-x64-deb": {
-      "version": "1.8.2",
-      "asset": "zodi-ai_1.8.2_amd64.deb",
-      "url": "https://github.com/ZodiBoomer/zodi-ai-releases-publique/releases/download/desktop-v1.8.2/zodi-ai_1.8.2_amd64.deb",
-      "sha256": "c9d9a8961d43bb0da3574848fe9ac25f8364c4732270ccf0dbe6d5b8ddb2f781",
-      "releaseTag": "desktop-v1.8.2",
-      "publishedAt": "2026-11-29T23:13:59Z"
+      "version": "1.8.3",
+      "asset": "zodi-ai_1.8.3_amd64.deb",
+      "url": "https://github.com/ZodiBoomer/zodi-ai-releases-publique/releases/download/desktop-v1.8.3/zodi-ai_1.8.3_amd64.deb",
+      "sha256": "bb6b10148a78b41792bfd7818960958451a7462695a0a1ccca9a2f7da3945305",
+      "releaseTag": "desktop-v1.8.3",
+      "publishedAt": "2026-11-29T23:31:35Z"
     },
     "linux-x64-tar-gz": {
-      "version": "1.8.2",
+      "version": "1.8.3",
       "asset": "Zodi-AI-Linux-x64.tar.gz",
-      "url": "https://github.com/ZodiBoomer/zodi-ai-releases-publique/releases/download/desktop-v1.8.2/Zodi-AI-Linux-x64.tar.gz",
-      "sha256": "b9da20644e713c6b99c22cff90aff045ac66fcefd8596d59b9aabae3ae3adc21",
-      "releaseTag": "desktop-v1.8.2",
-      "publishedAt": "2026-11-29T23:13:59Z"
+      "url": "https://github.com/ZodiBoomer/zodi-ai-releases-publique/releases/download/desktop-v1.8.3/Zodi-AI-Linux-x64.tar.gz",
+      "sha256": "7e4b6ce9264fe932694a4b49b1fdb27f5aa118ea8d6d73cb5910df8d9146430a",
+      "releaseTag": "desktop-v1.8.3",
+      "publishedAt": "2026-11-29T23:31:35Z"
     }
   },
   "notes": "Current published stable assets. This index is refreshed automatically after future desktop and Android releases."
