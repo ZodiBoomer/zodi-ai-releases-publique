@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "app": "ZODIX",
   "channel": "stable",
-  "version": "1.8.5",
-  "publishedAt": "2026-12-01T19:00:38.741Z",
+  "version": "1.8.6",
+  "publishedAt": "2026-12-01T19:06:03.638Z",
   "minimumSupportedVersion": "0.0.0",
   "platforms": {
     "windows-x64": {
@@ -15,12 +15,12 @@
       "publishedAt": "2026-12-01T19:00:28Z"
     },
     "android-universal": {
-      "version": "1.8.5",
+      "version": "1.8.6",
       "asset": "app-release.apk",
-      "url": "https://github.com/ZodiBoomer/zodi-ai-releases-publique/releases/download/android-v1.8.5/app-release.apk",
-      "sha256": "3c7bef74b4414bf11b4e9ce7e3a23430ce44cae6165d1801436d4a2ec97fb623",
-      "releaseTag": "android-v1.8.5",
-      "publishedAt": "2026-12-01T16:11:52Z"
+      "url": "https://github.com/ZodiBoomer/zodi-ai-releases-publique/releases/download/android-v1.8.6/app-release.apk",
+      "sha256": "105e92ce5335b753bf739172489ff694b99092ede98431eee43e1fe809c4daf8",
+      "releaseTag": "android-v1.8.6",
+      "publishedAt": "2026-12-01T19:05:53Z"
     },
     "linux-x64-deb": {
       "version": "1.8.5",
