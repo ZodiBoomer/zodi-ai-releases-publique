@@ -55,7 +55,7 @@ jobs:
 
             let index = {
               schemaVersion: 2,
-              app: "Zodi AI",
+              app: "ZODIX",
               channel: "stable",
               publishedAt: null,
               platforms: {
@@ -81,7 +81,7 @@ jobs:
             }
 
             index.schemaVersion = 2;
-            index.app = "Zodi AI";
+            index.app = "ZODIX";
             index.channel = "stable";
             index.platforms ||= {};
 
